@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_description">
+        MindGate observes the currently-foregrounded app so it can gate
+        distracting apps behind a quick brain teaser. The app does not
+        read, record, or transmit any screen content.
+    </string>
+    <string name="blocker_channel_name">MindGate Focus</string>
+    <string name="blocker_channel_description">Keeps the focus guard running while MindGate watches for distracting apps.</string>
+    <string name="blocker_notification_title">MindGate is on guard</string>
+    <string name="blocker_notification_text">Tap to open MindGate. Stay focused.</string>
+</resources>
